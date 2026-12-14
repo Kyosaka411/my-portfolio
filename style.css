@@ -413,3 +413,10 @@ left: -34px;
 }
 
 }
+
+.skills-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; max-width: 780px; margin: 0 auto; }
+.skill-tag { display: inline-block; background: var(--surface); color: var(--primary-dark); border: 1.5px solid #bfdbfe; border-radius: 999px; font-weight: 600; transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease; }
+.skill-lg { font-size: 1.15rem; padding: 12px 24px; }
+.skill-md { font-size: 1rem; padding: 10px 20px; }
+.skill-sm { font-size: 0.9rem; padding: 8px 16px; }
+.skill-tag:hover { transform: scale(1.08); background: var(--primary); color: #ffffff; border-color: var(--primary); }
